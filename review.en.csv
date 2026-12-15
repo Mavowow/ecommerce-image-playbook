@@ -1,0 +1,10 @@
+ID,Product and variant,Use,Acceptance criteria,Reference,Output file,Status,Notes
+S01,Teal serum bottle,Front view on white,Shape and volume text match the current front photo,,,Pending,
+S02,Teal serum bottle,Dropper close-up,A real close-up confirms the gap between the tip and base,,,Pending,
+S03,Teal serum bottle,Water scene,Color and outline match the item and ripples leave the label clear,,,Pending,
+S04,Teal serum bottle,Bathroom counter,One bottle with no implied extras,,,Pending,
+B01,Burgundy bag,Variant image,Correct color with one top handle and a gold-tone clasp and no extra charms,,,Pending,
+B02,Ivory bag,Variant image,Correct color with one top handle and a gold-tone clasp and no extra charms,,,Pending,
+B03,Forest green bag,Variant image,Matches the green option and is distinct from navy with one top handle and a gold-tone clasp,,,Pending,
+B04,Navy bag,Variant image,Matches the navy option and is distinct from green with one top handle and a gold-tone clasp,,,Pending,
+H01,Black headphones,Dark scene,Visible headband with natural contact shadows and no added lights,,,Pending,
